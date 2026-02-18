@@ -3,7 +3,8 @@
 ## 👩‍💻 Author  
 Pallavi Arshanapelli  
 B.Tech CSE (AI & DS) – Marwadi University  
-LinkedIn: https://www.linkedin.com/in/arshanapelli-pallavi-0b5737349  
+LinkedIn:[Pallavi](https://www.linkedin.com/in/arshanapelli-pallavi-0b5737349)
+ 
 
 ---
 
